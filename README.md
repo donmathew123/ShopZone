@@ -1,4 +1,5 @@
-<img width="1920" height="924" alt="Screenshot (804)" src="https://github.com/user-attachments/assets/61dec1cd-454f-4300-a7c7-594b2dfefe18" /># 🛒 ShopZone – Full Stack E-commerce Application
+<img width="1920" height="918" alt="Screenshot (801)" src="https://github.com/user-attachments/assets/f5cec98b-665d-41ce-b0cd-acb99b9b085b" />
+ 🛒 ShopZone – Full Stack E-commerce Application
 
 ShopZone is a full-stack e-commerce application built using React.js, Node.js, Express.js, and PostgreSQL. It provides a shopping platform with a React-based frontend, a Node.js backend, and a PostgreSQL database.
 
