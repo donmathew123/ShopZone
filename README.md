@@ -1,16 +1,49 @@
-# React + Vite
+<img width="1920" height="924" alt="Screenshot (804)" src="https://github.com/user-attachments/assets/61dec1cd-454f-4300-a7c7-594b2dfefe18" /># 🛒 ShopZone – Full Stack E-commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ShopZone is a full-stack e-commerce application built using React.js, Node.js, Express.js, and PostgreSQL. It provides a shopping platform with a React-based frontend, a Node.js backend, and a PostgreSQL database.
 
-Currently, two official plugins are available:
+## 🚀 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Frontend**
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
 
-## React Compiler
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Database**
+- PostgreSQL
 
-## Expanding the ESLint configuration
+**Tools**
+- Git
+- GitHub
+- VS Code
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- Responsive user interface.
+- Product listing and display.
+- Dynamic frontend and backend integration.
+- RESTful API development.
+- Product CRUD operations.
+- PostgreSQL database integration.
+
+## 📸 Screenshots
+
+<img width="1920" height="918" alt="Screenshot (801)" src="https://github.com/user-attachments/assets/c815a203-8f7e-4f7a-bb0c-6b7eb1a12f9a" />
+<img width="1920" height="916" alt="Screenshot (802)" src="https://github.com/user-attachments/assets/eeffc9c3-d6c1-4946-8da2-8a44051605e0" />
+<img width="1897" height="929" alt="Screenshot (803)" src="https://github.com/user-attachments/assets/4558b8f1-307b-4aa3-9af7-5699a9e499b2" />
+<img width="1920" height="924" alt="Screenshot (804)" src="https://github.com/user-attachments/assets/e8ced993-e88c-43f5-9106-0d8b078c837a" />
+<img width="1920" height="926" alt="Screenshot (805)" src="https://github.com/user-attachments/assets/35345c3c-5632-49d4-ab15-d7234cb32cff" />
+<img width="1920" height="888" alt="Screenshot (806)" src="https://github.com/user-attachments/assets/41b8f3c9-8040-49f0-91c4-3e8cbc9496bd" />
+<img width="1920" height="929" alt="Screenshot (808)" src="https://github.com/user-attachments/assets/995b9abe-6799-4a73-90c2-c68a82577edd" />
+
+
+
+
+
